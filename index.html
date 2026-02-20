@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <nav>
+            <a href="#">Dashboard</a>
+            <a href="#">Users</a>
+            <a href="#">Posts</a>
+            <a href="#">Analytics</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <header class="topbar">
+            <input type="text" placeholder="Search...">
+            <div class="profile">Admin</div>
+        </header>
+        <section class="stats-cards">
+            <div class="card">
+                <h3>Users</h3>
+                <p>1,245</p>
+            </div>
+            <div class="card">
+                <h3>Posts</h3>
+                <p>632</p>
+            </div>
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>$12,450</p>
+            </div>
+            <div class="card">
+                <h3>Active</h3>
+                <p>512</p>
+            </div>
+        </section>
+        <section class="charts">
+            <div class="chart-container">
+                <h3>Users Growth</h3>
+                <canvas id="usersChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3>Revenue Overview</h3>
+                <canvas id="revenueChart"></canvas>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
